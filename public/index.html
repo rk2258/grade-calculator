@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Grade Calculator</h1>
+        <p>Enter your grades to calculate your average.</p>
+
+        <label for="grade1">Grade 1</label>
+        <input type="number" id="grade1" placeholder="Enter grade">
+
+        <label for="grade2">Grade 2</label>
+        <input type="number" id="grade2" placeholder="Enter grade">
+
+        <label for="grade3">Grade 3</label>
+        <input type="number" id="grade3" placeholder="Enter grade">
+
+        <button onclick="calculateGrade()">Calculate</button>
+        <button class="clear" onclick="clearGrades()">Clear</button>
+
+        <div id="result" aria-live="polite"></div>
+
+        <footer>Created by Ibrahim Rana</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
